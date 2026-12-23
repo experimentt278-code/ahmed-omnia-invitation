@@ -554,7 +554,9 @@
   }
   .frame video,.frame img{width:100%;height:auto;display:block}
   .btn[hidden]{display:none!important}
-  .film__video{max-width:300px}
+  .film__video{max-width:280px}
+  .film__wide{max-width:100%}
+  .film__photo{max-width:300px}
   .strip{
     display:flex;
     gap:.7rem;
@@ -839,13 +841,16 @@
     <h2 class="sec-title reveal">لحظاتنا</h2>
     <div class="film__stack reveal">
       <figure class="frame film__video">
-        <video id="filmVideo" src="film.mp4" poster="film.jpg" muted loop playsinline preload="none"></video>
+        <video id="filmVideo" src="film-portrait.mp4" poster="film.jpg" muted loop playsinline preload="none"></video>
+      </figure>
+      <figure class="frame film__wide">
+        <img src="wide.jpg" alt="أحمد وأمنية وسط الأهل والأصحاب" width="720" height="408" loading="lazy">
       </figure>
     </div>
-    <div class="strip reveal" aria-label="صور من الفرح">
-      <figure class="frame strip__item"><img src="still-2.0.jpg" alt="أحمد وأمنية في أول رقصة" width="360" height="640" loading="lazy"></figure>
-      <figure class="frame strip__item"><img src="still-17.8.jpg" alt="أحمد وأمنية بيصفقوا مع الأهل" width="360" height="640" loading="lazy"></figure>
-      <figure class="frame strip__item"><img src="still-14.5.jpg" alt="أحمد وأمنية وسط الأهل" width="360" height="640" loading="lazy"></figure>
+    <div class="film__stack reveal">
+      <figure class="frame film__photo">
+        <img src="photo2.jpg" alt="أحمد وأمنية بيصفقوا مع الأهل" width="456" height="570" loading="lazy">
+      </figure>
     </div>
   </section>
 
