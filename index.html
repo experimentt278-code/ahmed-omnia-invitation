@@ -37,7 +37,7 @@ html[lang=en] [data-l=en],html[lang=ar] [data-l=ar]{display:revert!important}
 #stage{position:fixed;inset:0;z-index:0;overflow:hidden;background:radial-gradient(ellipse at 50% 0%,oklch(32% .12 22),oklch(16% .05 18) 70%)}
 .stage__light{position:absolute;left:50%;top:8%;width:150%;height:110%;transform:translateX(-50%);pointer-events:none;
   background:radial-gradient(38% 46% at 50% 62%,rgba(255,176,92,.30),rgba(255,150,60,.10) 45%,rgba(255,140,50,0) 72%)}
-.stage__photo{position:absolute;left:50%;top:25%;height:51%;width:52%;transform:translateX(-50%);overflow:hidden}
+.stage__photo{position:absolute;left:14%;right:14%;top:22%;bottom:0;overflow:hidden}
 .stage__photo img{width:100%;height:100%;object-fit:cover;object-position:50% 50%}
 .stage__photo::after{content:"";position:absolute;inset:0;background:
   linear-gradient(180deg,rgba(20,3,6,.45),rgba(20,3,6,0) 30%,rgba(20,3,6,0) 62%,rgba(20,3,6,.55)),
@@ -55,8 +55,8 @@ html[lang=en] [data-l=en],html[lang=ar] [data-l=ar]{display:revert!important}
   background:linear-gradient(180deg,rgba(10,2,3,.55),rgba(10,2,3,.05) 22%,rgba(10,2,3,0) 55%,rgba(255,150,70,.10) 88%,rgba(255,160,80,.20))}
 .valance{position:absolute;left:0;right:0;top:0;height:15%;z-index:4;pointer-events:none}
 .valance svg{width:100%;height:100%;display:block}
-.candles{position:absolute;left:0;right:0;bottom:0;height:12%;z-index:5;pointer-events:none}
-.candles svg{width:100%;height:100%;display:block}
+.candles{position:absolute;left:0;right:0;bottom:0;height:16%;z-index:5;pointer-events:none}
+.candles img{width:100%;height:100%;display:block;object-fit:cover;object-position:50% 100%}
 .candles::before{content:"";position:absolute;left:-10%;right:-10%;bottom:-30%;height:150%;
   background:radial-gradient(60% 70% at 50% 90%,rgba(255,178,96,.30),rgba(255,150,60,.08) 50%,rgba(255,140,50,0) 75%)}
 main{position:relative;z-index:1}
@@ -72,8 +72,9 @@ main{position:relative;z-index:1}
 html[lang=ar] .names{font-family:var(--ar);font-style:normal;font-size:42px;line-height:1.5}
 .caps{display:block;margin-top:10px;font-family:var(--display);font-size:12px;letter-spacing:.35em;text-transform:uppercase;color:var(--gold-soft)}
 .hero__date{margin:6px 0 0;font-family:var(--body);font-style:italic;font-size:14px;color:oklch(90% .06 85/.8)}
-.hero__count{position:absolute;left:0;right:0;bottom:14%;z-index:6;text-align:center;
-  transition:opacity .8s ease,transform .8s ease}
+.cdbar{position:relative;z-index:6;background:oklch(16% .05 18);text-align:center;padding:26px 22px 34px;
+  border-top:1px solid oklch(82% .1 82/.16)}
+.hero__count{position:relative;transition:opacity .8s ease,transform .8s ease}
 .hero__count .caps{margin:0 0 10px;font-size:14px;letter-spacing:.25em}
 .count{display:flex;justify-content:center;gap:10px;direction:ltr}
 html[lang=ar] .count{direction:rtl}
@@ -232,19 +233,7 @@ html[lang=ar] .foot p{font-family:var(--ar);font-size:12.5px}
       fill="none" stroke="#d8bb84" stroke-width="1" opacity=".45"/>
     <g fill="#d8bb84" opacity=".5"><circle cx="40" cy="32" r="1.6"/><circle cx="120" cy="32" r="1.6"/><circle cx="200" cy="32" r="1.6"/><circle cx="280" cy="32" r="1.6"/><circle cx="360" cy="32" r="1.6"/></g>
   </svg></div>
-  <div class="candles"><svg viewBox="0 0 400 120" preserveAspectRatio="none" aria-hidden="true">
-    <defs><linearGradient id="cg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd9a0"/><stop offset="100%" stop-color="#ff9d3c"/></linearGradient>
-    <radialGradient id="cgl"><stop offset="0" stop-color="#ffcf8f" stop-opacity=".55"/><stop offset="100%" stop-color="#ffb060" stop-opacity="0"/></radialGradient></defs>
-    <g opacity=".9">
-      <ellipse cx="34" cy="64" rx="26" ry="20" fill="url(#cgl)"/><rect x="28" y="72" width="12" height="34" rx="2" fill="#f3e3c8" opacity=".85"/><ellipse cx="34" cy="66" rx="3.4" ry="7" fill="url(#cg)"/>
-      <ellipse cx="92" cy="70" rx="22" ry="17" fill="url(#cgl)"/><rect x="86" y="80" width="11" height="28" rx="2" fill="#f3e3c8" opacity=".8"/><ellipse cx="91" cy="72" rx="3" ry="6" fill="url(#cg)"/>
-      <ellipse cx="158" cy="66" rx="24" ry="19" fill="url(#cgl)"/><rect x="152" y="74" width="12" height="32" rx="2" fill="#f3e3c8" opacity=".85"/><ellipse cx="158" cy="68" rx="3.4" ry="7" fill="url(#cg)"/>
-      <ellipse cx="200" cy="72" rx="26" ry="18" fill="url(#cgl)"/><rect x="194" y="82" width="12" height="26" rx="2" fill="#f3e3c8" opacity=".8"/><ellipse cx="200" cy="74" rx="3.4" ry="6.5" fill="url(#cg)"/>
-      <ellipse cx="244" cy="66" rx="24" ry="19" fill="url(#cgl)"/><rect x="238" y="74" width="12" height="32" rx="2" fill="#f3e3c8" opacity=".85"/><ellipse cx="244" cy="68" rx="3.4" ry="7" fill="url(#cg)"/>
-      <ellipse cx="308" cy="70" rx="22" ry="17" fill="url(#cgl)"/><rect x="302" y="80" width="11" height="28" rx="2" fill="#f3e3c8" opacity=".8"/><ellipse cx="307" cy="72" rx="3" ry="6" fill="url(#cg)"/>
-      <ellipse cx="368" cy="64" rx="26" ry="20" fill="url(#cgl)"/><rect x="362" y="72" width="12" height="34" rx="2" fill="#f3e3c8" opacity=".85"/><ellipse cx="368" cy="66" rx="3.4" ry="7" fill="url(#cg)"/>
-    </g>
-  </svg></div>
+  <div class="candles"><img src="candles.png" alt=""></div>
 </div>
 <button class="ctl" id="langBtn" aria-label="Switch language"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 8 6 6M4 14l6-6 2-3M2 5h12M7 2h1M22 22l-5-10-5 10M14 18h6"/></svg><span data-l="en" lang="ar">العربية</span><span data-l="ar">English</span></button>
 <button class="ctl" id="soundBtn" aria-label="Sound"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4.7 6.4 7.6A1.4 1.4 0 0 1 5.4 8H3v8h2.4c.4 0 .7.1 1 .4l4.6 2.9z"/><path d="M16 9a5 5 0 0 1 0 6M19.4 18.4a9 9 0 0 0 0-12.7"/></svg></button>
@@ -264,6 +253,8 @@ html[lang=ar] .foot p{font-family:var(--ar);font-size:12.5px}
     <span class="caps"><span data-l="en">Are getting married</span><span data-l="ar">يتزوجان</span></span>
     <p class="hero__date"><span data-l="en">Saturday, 13 March 2027</span><span data-l="ar">السبت ١٣ مارس ٢٠٢٧</span></p>
   </div>
+  </section>
+<div class="cdbar">
   <div class="hero__count">
     <span class="caps"><span data-l="en">The big day is coming</span><span data-l="ar">العد التنازلي</span></span>
     <div class="count">
@@ -273,7 +264,7 @@ html[lang=ar] .foot p{font-family:var(--ar);font-size:12.5px}
       <div><b id="cs">0</b><span data-l="en">Seconds</span><span data-l="ar">ثانية</span></div>
     </div>
   </div>
-</section>
+</div>
 <div class="veil">
 <section class="sec" id="verse">
   <div class="verse"><div class="verse__in">
@@ -340,16 +331,16 @@ html[lang=ar] .foot p{font-family:var(--ar);font-size:12.5px}
 <audio id="music" src="music.mp3" loop preload="auto"></audio>
 <script>
 (function(){
-  var APEX=0.25, BASE=0.73, HALF=0.26;
+  var APEX=0.22, BASE=1.0, HALF=0.46;
   var L=document.getElementById('curL'), R=document.getElementById('curR');
   function poly(side,t){
     var pts=[], N=26;
     for(var i=0;i<=N;i++){
-      var u=i/N, y=APEX+(BASE-APEX)*u, hw=HALF*Math.pow(u,0.92)*t;
+      var u=i/N, y=APEX+(BASE-APEX)*u;
+      var hw=HALF*(0.55*Math.pow(u,1.7)+0.45*Math.pow(u,4.5))*t;
       var x=side==='l'?0.5-hw:0.5+hw;
       pts.push((x*100).toFixed(2)+'% '+(y*100).toFixed(2)+'%');
     }
-    pts.push('50% '+(BASE*100).toFixed(2)+'%');
     pts.push('50% 100%');
     pts.push(side==='l'?'0% 100%':'100% 100%');
     pts.push(side==='l'?'0% 0%':'100% 0%');
